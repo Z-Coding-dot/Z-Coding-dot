@@ -1,16 +1,16 @@
 <h1 align="center">Hi 👋, I'm Ziaulhaq Parsa karimi</h1>
-<h3 align="center">A passionate frontend developer from Astana</h3>
+<h3 align="center">A passionate Web developer from Astana</h3>
 
 <p align="left"> <img src="https://portfolio-alpha-six-ysxh4zoxwd.vercel.app/assets/logo-vsJ9Ynuc.png" alt="z-coding-dot"/> </p>
 - 🔭 I’m currently working on [SkillBridge](https://github.com/Z-Coding-dot/Skill-Bridge)
 
 - 🌱 I’m currently learning **React JS, Redux Toolkit, etc..**
 
-- 👯 I’m looking to collaborate on [TMDB Movie](https://github.com/Z-Coding-dot/TMDB-Movie)
+- 👯 I’m looking to collaborate on [TMDB Movie](https://github.com/Z-Coding-dot/TMDB-Movi)
 
 - 🤝 I’m looking for help with [Online Store](https://github.com/Z-Coding-dot/Online-Store)
 
-- 👨‍💻 All of my projects are available at [https://github.com/Z-Coding-dot](https://github.com/Z-Coding-dot)
+- 👨‍💻 All of my projects are available at [https://github.com/Z-Coding-dot](https://github.com/Z-Codingdot)
 
 - 💬 Ask me about **React, Tailwind CSS, Bootstrap, etc..**
 
